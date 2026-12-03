@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/latest"><strong>下载正式版 2.6</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/latest"><strong>下载正式版 2.7</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -35,11 +35,11 @@
 
 ## 最近更新
 
-**正式版 2.6 · 2026-11-30**
+**正式版 2.7 · 2026-12-03**
 
-- **训练赛记录**可按胜负筛选和手动填写局数，较长的队名在一行完整显示。
-- **BP 总览**支持按队伍和英雄跨日期筛选，横向展示增加表头筛选。
-- **英雄池与资料库**支持在一张 A4 印全五路英雄池，以及在逐局详情筛选同赛季多个赛区的赛事。
+- **逐局详情**可以独立并排查看。赛区和赛事筛选即时更新胜负和胜率。
+- **BP 与统计**优化横向列宽和分路英雄筛选，选手统计增加每死伤害。
+- **训练赛记录**同一天后录入的对局排在上方。
 
 [查看正式版更新日志](CHANGELOG.md)
 
@@ -567,7 +567,7 @@
 
 ## 安装与使用
 
-1. 使用 Windows x64。在[正式版发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest)的 **Assets** 下载 `ReviewStudio-Formal-2.6-Online-20261130.exe` 并运行安装。
+1. 使用 Windows x64。在[正式版发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest)的 **Assets** 下载 `ReviewStudio-Formal-2.7-Online-20261203.exe` 并运行安装。
 2. 第一次打开需要联网。没登录也可以查看公开赛事。登录并加入团队后，能按权限查看或编辑该队的训练赛、BP 和统计。
 
 ## 数据与升级
