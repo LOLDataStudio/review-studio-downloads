@@ -15,9 +15,9 @@ Review Studio 是一款用来记训练赛、复盘和准备 BP 的英雄联盟�
 
 ## 下载与安装
 
-[**下载正式版 2.6（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest) · [正式版更新日志](CHANGELOG.md)
+[**下载正式版 2.7（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest) · [正式版更新日志](CHANGELOG.md)
 
-在发布页的 **Assets** 下载 `ReviewStudio-Formal-2.6-Online-20261130.exe` 并安装。
+在发布页的 **Assets** 下载 `ReviewStudio-Formal-2.7-Online-20261203.exe` 并安装。
 
 第一次打开时要联网。升级前先备份本机数据、退出软件，再安装到原正式版的安装目录。这样可以保留已有数据和配置。
 
@@ -69,11 +69,11 @@ Picks & Bans 里既可以顺着系列赛看每一局，也能把几局排到同�
 
 ## 最近更新
 
-**正式版 2.6 · 2026-11-30**
+**正式版 2.7 · 2026-12-03**
 
-- **训练赛记录**可按胜负筛选和手动填写局数，较长的队名在一行完整显示。
-- **BP 总览**支持按队伍和英雄跨日期筛选，横向展示增加表头筛选。
-- **英雄池与资料库**支持在一张 A4 印全五路英雄池，以及在逐局详情筛选同赛季多个赛区的赛事。
+- **逐局详情**可以独立并排查看。赛区和赛事筛选即时更新胜负和胜率。
+- **BP 与统计**优化横向列宽和分路英雄筛选，选手统计增加每死伤害。
+- **训练赛记录**同一天后录入的对局排在上方。
 
 [查看历次正式版更新](CHANGELOG.md)
 
