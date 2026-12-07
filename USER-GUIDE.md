@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/latest"><strong>下载正式版 2.7</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/latest"><strong>下载正式版 2.8.1</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -35,11 +35,12 @@
 
 ## 最近更新
 
-**正式版 2.7 · 2026-12-03**
+**正式版 2.8.1 · 2026-12-07**
 
-- **逐局详情**可以独立并排查看。赛区和赛事筛选即时更新胜负和胜率。
-- **BP 与统计**优化横向列宽和分路英雄筛选，选手统计增加每死伤害。
-- **训练赛记录**同一天后录入的对局排在上方。
+- **赛事资料**新增 Match History 和「伤转」，队伍比赛历史可向下滚动加载。
+- **对局记录**可在副屏打开多个页签，显示英雄或选手头像。
+- **排位总览**新增 LDL 和韩服自由人。队伍战绩显示各英雄的胜负比例。
+- **战队选手库**支持按赛区选队、批量调整战队和登记多个韩服 ID。
 
 [查看正式版更新日志](CHANGELOG.md)
 
@@ -567,11 +568,11 @@
 
 ## 安装与使用
 
-1. 使用 Windows x64。在[正式版发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest)的 **Assets** 下载 `ReviewStudio-Formal-2.7-Online-20261203.exe` 并运行安装。
+1. 使用 Windows x64。在[正式版发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/latest)的 **Assets** 下载 `ReviewStudio-Formal-2.8.1-Online-20261207.exe` 并运行安装。
 2. 第一次打开需要联网。没登录也可以查看公开赛事。登录并加入团队后，能按权限查看或编辑该队的训练赛、BP 和统计。
 
 ## 数据与升级
 
 升级前先退出软件，备份本机数据。覆盖安装时选原正式版的目录，这样会保留数据和配置。历次升级说明见更新日志。 [正式版更新日志](CHANGELOG.md)
 
-安装含更新功能的 2.7 后，登录并打开「设置 → 检查更新」。发现新版本时，可先查看更新说明，再选择「下载并更新」。
+登录后打开「设置 → 检查更新」。发现新版本时，可先查看更新说明，再选择「下载并更新」。
