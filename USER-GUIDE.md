@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.0-20261220"><strong>下载正式版 3.0</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.0.1-20261220"><strong>下载正式版 3.0.1</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -34,6 +34,10 @@
 **使用指南** · [返回项目介绍](README.md)
 
 ## 最近更新
+
+**正式版 3.0.1 · 2026-12-20**
+
+- 优化在线连接，软件可直接连接上海服务。
 
 **正式版 3.0 · 2026-12-20**
 
@@ -683,7 +687,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.0 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.0-20261220)，从 **Assets** 下载 `ReviewStudio-Formal-3.0-Online-20261220.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.0.1 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.0.1-20261220)，从 **Assets** 下载 `ReviewStudio-Formal-3.0.1-Online-20261220.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
