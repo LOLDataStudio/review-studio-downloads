@@ -15,9 +15,9 @@ Review Studio 是一款 Windows 桌面软件，供英雄联盟队伍记录训练
 
 ## 下载与安装
 
-[**下载正式版 3.0.1（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.0.1-20261220) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
+[**下载正式版 3.1（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.1-20261221) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
 
-在发布页的 **Assets** 下载 `ReviewStudio-Formal-3.0.1-Online-20261220.exe` 并安装。
+在发布页的 **Assets** 下载 `ReviewStudio-Formal-3.1-Online-20261221.exe` 并安装。
 
 第一次打开时要联网。升级前先备份本机数据、退出软件，再安装到原正式版的安装目录。这样可以保留已有数据和配置。
 
@@ -84,6 +84,10 @@ Picks & Bans 里既可以顺着系列赛看每一局，也能把几局排到同�
 点标题栏铃铛查看公共资料变更、更新和定向通知。复盘时也可右键侧栏入口，选「在新窗口打开」，在另一个窗口并排看数据。
 
 ## 最近更新
+
+**正式版 3.1 · 2026-12-21**
+
+新增两种 BP 拖拽模式和四赛区排位统计，默认显示最近 30 天。输入模式可把当前模拟页全部小局打印在一张 A4 纸上。
 
 **正式版 3.0.1 · 2026-12-20**
 
