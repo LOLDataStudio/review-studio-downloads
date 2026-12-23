@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.3-20261223"><strong>下载正式版 3.3</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.4-20261223"><strong>下载正式版 3.4</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -34,6 +34,10 @@
 **使用指南** · [返回项目介绍](README.md)
 
 ## 最近更新
+
+**正式版 3.4 · 2026-12-23**
+
+Picks & Bans 可合并查看同一赛季、同一赛区的多个赛段。赛区总览可用横向滑块切换视图。优化筛选面板的显示，修复赛事刷新时弹窗关闭和副屏装备筛选被重置的问题。
 
 **正式版 3.3 · 2026-12-23**
 
@@ -343,6 +347,10 @@
 
 ## 资料库
 
+在 LPL、LCK 或 Worlds 的赛段卡片点击「Picks & Bans」，默认只看该赛段。在「筛选队伍」右侧点「筛选赛段」，勾选同赛季、同赛区的其他赛段，合并查看对局。还可同时筛选英雄和队伍。点击页头标题恢复入口赛段。
+
+在「赛区总览」用横向滑块切换「看英雄」和「看队伍」。当前选项带勾，聚焦后也可按左右键切换。
+
 在 LPL 或 LCK 顶部选择赛季。新赛季还没有赛果时，默认展示上一赛季。时间线显示到当前高亮赛段，遇到资料缺失时等待补齐。Worlds 位于资料库末尾。
 
 <a name="公开赛事"></a>
@@ -362,7 +370,7 @@
 
 在热门英雄明细点对位场次，或在装备胜率榜点指定英雄的场次蓝条，可在副屏查看对应对局。点选手进入时会先勾选该选手，之后仍可筛选其他使用该英雄的选手。
 
-点击成装或组合的场次，副屏会勾选对应装备。在「装备」表头选择多件时，只保留同时出齐这些装备的对局。「排除所选」只看一件所选装备都没有出的对局。「全选」取消装备限制，保留其他筛选。
+点击成装或组合的场次，副屏会勾选对应装备。在「装备」表头选择多件时，只保留同时出齐这些装备的对局。「排除所选」只看一件所选装备都没有出的对局。「全选」取消装备限制，保留其他筛选。资料刷新或重试后会保留最近一次选择，手动重置可恢复入口的装备条件。
 
 「看队伍」默认按战队综合战绩排序，不再分组。选手数据表使用固定列宽。
 
@@ -717,7 +725,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.3 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.3-20261223)，从 **Assets** 下载 `ReviewStudio-Formal-3.3-Online-20261223.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.4 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.4-20261223)，从 **Assets** 下载 `ReviewStudio-Formal-3.4-Online-20261223.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
