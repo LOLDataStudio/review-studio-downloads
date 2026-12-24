@@ -1,7 +1,7 @@
 <a name="review-studio"></a>
 
 <h1 align="center">
-  <img src="assets/review-studio.png" width="54" align="absmiddle" alt=""><img src="assets/review-studio-wordmark.svg" width="226" align="absmiddle" alt="Review Studio">
+  <img src="assets/lds-desktop.png" width="54" align="absmiddle" alt=""> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lds-dark-inline.svg"><img src="assets/lds-light-inline.svg" width="244" align="absmiddle" alt="LOL Data Studio"></picture>
 </h1>
 
 <a name="作者"></a>
@@ -11,15 +11,15 @@
 </p>
 
 <p align="center"><strong>英雄联盟训练赛复盘与备战工具</strong><br>
-Review Studio 是一款 Windows 桌面软件，供英雄联盟队伍记录训练赛、复盘对线与团战、整理英雄池和准备 BP。也可以用它查职业赛事的逐局阵容、禁选和统计，以及 LPL、LCK、LDL 和 LCK CL 选手的韩服战绩。</p>
+LOL Data Studio 是一款 Windows 桌面软件，供英雄联盟队伍记录训练赛、复盘对线与团战、整理英雄池和准备 BP。也可以用它查职业赛事的逐局阵容、禁选和统计，以及 LPL、LCK、LDL 和 LCK CL 选手的韩服战绩。</p>
 
 ## 下载与安装
 
-[**下载正式版 3.4（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.4-20261223) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
+[**下载正式版 3.5（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.5-20261224) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
 
-在发布页的 **Assets** 下载 `ReviewStudio-Formal-3.4-Online-20261223.exe` 并安装。
+在发布页的 **Assets** 下载 `LOLDataStudio-Formal-3.5-Online-20261224.exe` 并安装。
 
-第一次打开时要联网。升级前先备份本机数据、退出软件，再安装到原正式版的安装目录。这样可以保留已有数据和配置。
+第一次打开时要联网。已安装 3.4 或 3.4.1 的用户，可在「设置 → 检查更新」直接升级。新版保留本机资料、个人设置和有效的已记住登录。原版默认目录通过检查后更名为 LOL Data Studio，自定义目录或重名时保持原位置。
 
 已安装支持软件内更新的正式版时，登录后可在「设置 → 检查更新」升级。想先熟悉训练赛、赛程和排位页面，可以使用内置样例数据的[官网演示版](https://reviewstudio.lyadata.site/)。
 
@@ -84,6 +84,14 @@ Picks & Bans 里既可以顺着系列赛看每一局，也能把几局排到同�
 点标题栏铃铛查看公共资料变更、更新和定向通知。复盘时也可右键侧栏入口，选「在新窗口打开」，在另一个窗口并排看数据。
 
 ## 最近更新
+
+**正式版 3.5 · 2026-12-24**
+
+软件更名为 LOL Data Studio，更新侧栏标志和 Windows 图标。界面可选霁蓝、朱红、鸦青和毛玻璃。点击主屏右上角在线人数查看成员。训练赛截图先预览再上传，新建记录不预选胜负，BP 总览按录入顺序从左到右显示。修复部分选手段位不更新的问题。
+
+**正式版 3.4.1 · 2026-12-23**
+
+训练赛、对线和复盘调整大劣与大优的标识颜色，原评分不变。此前已通过软件内更新提供。
 
 **正式版 3.4 · 2026-12-23**
 

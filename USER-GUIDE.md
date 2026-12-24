@@ -1,7 +1,7 @@
 <a name="review-studio"></a>
 
 <h1 align="center">
-  <img src="assets/review-studio.png" width="54" align="absmiddle" alt=""><img src="assets/review-studio-wordmark.svg" width="226" align="absmiddle" alt="Review Studio">
+  <img src="assets/lds-desktop.png" width="54" align="absmiddle" alt=""> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lds-dark-inline.svg"><img src="assets/lds-light-inline.svg" width="244" align="absmiddle" alt="LOL Data Studio"></picture>
 </h1>
 
 <a name="作者"></a>
@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.4-20261223"><strong>下载正式版 3.4</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.5-20261224"><strong>下载正式版 3.5</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -34,6 +34,16 @@
 **使用指南** · [返回项目介绍](README.md)
 
 ## 最近更新
+
+点击主屏右上角的在线人数，即可查看在当前工作区公开在线的成员和所在页面。副屏不显示名单。BP 总览的常规展示按录入顺序从左到右排列，同一天重复的局号仍按录入先后显示。
+
+**正式版 3.5 · 2026-12-24**
+
+软件更名为 LOL Data Studio，更新侧栏标志和 Windows 图标。界面可选霁蓝、朱红、鸦青和毛玻璃。点击主屏右上角在线人数查看成员。训练赛截图先预览再上传，新建记录不预选胜负，BP 总览按录入顺序从左到右显示。修复部分选手段位不更新的问题。
+
+**正式版 3.4.1 · 2026-12-23**
+
+训练赛、对线和复盘调整大劣与大优的标识颜色，原评分不变。此前已通过软件内更新提供。
 
 **正式版 3.4 · 2026-12-23**
 
@@ -124,6 +134,8 @@ Picks & Bans 可合并查看同一赛季、同一赛区的多个赛段。赛区�
 [![训练赛记录表格中的日期、对手、选边和对位结果。](assets/match-list.webp)](assets/match-list.webp)
 
 **新增训练赛**
+
+新增时胜负留空，保存前请选择结果。在「BP + KDA」里粘贴或选择截图即可预览，上传期间可继续录入，完成后保存。编辑英雄名时按左右键移动光标，未编辑时按左右键切换格子。
 
 [![新增训练赛时的表格录入行、禁选选项和截图入口。](assets/match-entry.webp)](assets/match-entry.webp)
 
@@ -544,7 +556,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 | 入口或栏目 | 可以做什么 |
 | --- | --- |
 | **个人信息** | 登录后可以改显示名称、头像和密码，也可以退出登录。上传图片后，用拖动和缩放来裁切头像。也可直接点击标题栏头像或用户名。 |
-| **界面主题与字体** | 可切换 1.0 原版和 2.0，两组都可选经典蓝、雾港蓝、夜航蓝和毛玻璃。切换版本保留配色和毛玻璃设置，也可调字体粗细。右键毛玻璃卡片打开「毛玻璃设置」，可预览色调、透明度和滑块样式。点保存应用设置，点取消恢复进入设置前的外观。 |
+| **界面主题与字体** | 可选霁蓝、朱红、鸦青和毛玻璃，也可调字体粗细。原经典蓝和雾港蓝升级为霁蓝，夜航蓝升级为鸦青。保留毛玻璃设置。右键毛玻璃卡片打开「毛玻璃设置」，可预览色调、透明度和滑块样式。点保存应用设置，点取消恢复进入设置前的外观。 |
 | **页面与表格** | 选择等比缩放或原尺寸、固定或手动侧栏宽度、滚动停止后显示表头或一直显示。可设重新进入页面时每次重置、离开 30 秒后重置或在本窗口保留，并选择赛事图按内容宽度适配或使用原有布局。 |
 | **团队工作空间与团队数据** | 查看当前所在的空间。软件管理员可在获授权的团队与公共资料间切换。在线团队数据按账号权限从服务器读取。断线且有未提交编辑时，可从同步提示导出未提交的修改。 |
 
@@ -725,7 +737,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.4 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.4-20261223)，从 **Assets** 下载 `ReviewStudio-Formal-3.4-Online-20261223.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.5 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.5-20261224)，从 **Assets** 下载 `LOLDataStudio-Formal-3.5-Online-20261224.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
