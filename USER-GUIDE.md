@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.5-20261224"><strong>下载正式版 3.5</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.6-20261225"><strong>下载正式版 3.6</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -36,6 +36,10 @@
 ## 最近更新
 
 点击主屏右上角的在线人数，即可查看在当前工作区公开在线的成员和所在页面。副屏不显示名单。BP 总览的常规展示按录入顺序从左到右排列，同一天重复的局号仍按录入先后显示。
+
+**正式版 3.6 · 2026-12-25**
+
+新建训练赛沿用上一次录入的对手，胜负可留空。位置筛选显示英雄战绩。排位总览只列 LPL 和 LDL，LPL 自由人不再计入统计。
 
 **正式版 3.5 · 2026-12-24**
 
@@ -89,7 +93,7 @@ Picks & Bans 可合并查看同一赛季、同一赛区的多个赛段。赛区�
 </tbody>
 <tbody>
 <tr><th rowspan="2" scope="rowgroup" align="left" valign="top"><strong><a href="#资料库">资料库</a></strong></th><td><a href="#worldslpl-与-lck">Worlds、LPL、LCK</a></td><td><a href="#赛事-match-history">Match History</a> · <a href="#公开赛事禁选与英雄统计">禁选与英雄统计</a> · <a href="#players-与逐局数据">选手统计</a> · <a href="#战队比赛历史">战队比赛历史</a> · <a href="#副屏对局记录">副屏对局记录</a></td></tr>
-<tr><td><a href="#排位总览">排位总览</a></td><td>LPL、LCK、LDL 和 LCK CL 队伍战绩 · <a href="#登记韩服自由人">登记韩服自由人</a> · <a href="#版本更新">版本更新</a></td></tr>
+<tr><td><a href="#排位总览">排位总览</a></td><td>LPL 和 LDL 队伍战绩 · <a href="#版本更新">版本更新</a></td></tr>
 </tbody>
 <tbody>
 <tr><th rowspan="2" scope="rowgroup" align="left" valign="top"><strong><a href="#设置">设置</a></strong></th><td><a href="#设置页">设置页</a></td><td><a href="#个人信息与界面外观">个人信息与界面外观</a> · <a href="#基础资料库">基础资料库</a> · <a href="#新增选手或调整战队">调整战队</a> · <a href="#编辑并发布公共资料">发布公共资料</a></td></tr>
@@ -135,7 +139,11 @@ Picks & Bans 可合并查看同一赛季、同一赛区的多个赛段。赛区�
 
 **新增训练赛**
 
-新增时胜负留空，保存前请选择结果。在「BP + KDA」里粘贴或选择截图即可预览，上传期间可继续录入，完成后保存。编辑英雄名时按左右键移动光标，未编辑时按左右键切换格子。
+新建时沿用本队最后录入一场的日期、版本和对手，对手可以改。胜负可留空后补。未填结果计入局数，胜率按已填结果计算，没有已填结果时显示「—」。
+
+点击己方或对位的位置图标，在英雄筛选框查看局数、胜负和胜率。己方列看本队战绩，对位列看对手战绩。选择「全选」只会选中当前搜索结果。
+
+在「BP + KDA」里粘贴或选择截图即可预览，上传期间可继续录入，完成后保存。输入英雄名并显示头像后，按方向键可移到相邻格。未匹配时左右键移动光标，输入法选字不受影响。
 
 [![新增训练赛时的表格录入行、禁选选项和截图入口。](assets/match-entry.webp)](assets/match-entry.webp)
 
@@ -211,7 +219,7 @@ Picks & Bans 可合并查看同一赛季、同一赛区的多个赛段。赛区�
 
 ### 赛事复盘
 
-点一行训练赛的「复盘」，会打开那一局。从侧栏打开「赛事复盘」，会优先回到上次看的比赛。点训练赛分组标题旁的「复盘」，可以显示或收起侧栏入口。
+在「训练赛记录」中找到要复盘的一局，打开该行的「复盘」。侧栏不再显示复盘开关和单独的赛事复盘入口。
 
 <picture>
   <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/guide/review-navigation-night-compact.png">
@@ -511,7 +519,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 队伍战绩按选手先加载最近 20 局，后续分批读取。「统计中」表示当前范围尚未读完。按己方和对位英雄筛选时，局数、胜率与 KDA 随之变化。重开计入局数，不计胜率和 KDA。
 
-登录并进入团队工作空间，从「资料库 → 排位总览」打开 LPL、LCK、LDL 或 LCK CL。选手卡显示已收录的段位和对局状态。点战队可打开「队伍战绩」，点选手可直接定位到对应列。
+登录并进入团队工作空间，从「资料库 → 排位总览」打开 LPL 或 LDL。选手卡显示已收录的段位和对局状态。点战队可打开「队伍战绩」，点选手可直接定位到对应列。 LPL 不再显示自由人，战队人数、对局状态和赛区统计均排除自由人。
 
 「全部账号」会列出排位名单已收到的韩服 ID。等待核实、未找到或归属冲突的账号暂不可选，也不计战绩。核实后自动可选。若刚在团队资料中添加了账号，请先核对是否已通过公共资料确认同步。
 
@@ -531,9 +539,9 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 </details>
 
-#### 登记韩服自由人
+#### 排位名单与统计范围
 
-进入排位总览的 LPL 列表，打开「自由人」。点「添加自由人」，填写完整的韩服 Riot ID，格式为 `游戏名称#标签`，再点「加入查询名单」。服务器在后续采集时核对账号并补充战绩。软件管理员可维护自由人的资料。
+这里只显示 LPL 和 LDL 的战队。近 30 天和全年统计采用同一名单范围。已隐藏队伍的旧链接会回到总览，历史记录保留。其他赛区仍可在战队选手库和职业赛事中查看。
 
 排位总览按已发布的公共名单显示队伍和队员。暂未登记韩服 ID 的公共选手也可列出，登记方法见[战队选手库](#战队选手库)。在排位总览点「数据说明」，可查看 Riot 与 OP.GG 数据的采集范围。
 
@@ -737,7 +745,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.5 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.5-20261224)，从 **Assets** 下载 `LOLDataStudio-Formal-3.5-Online-20261224.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.6 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.6-20261225)，从 **Assets** 下载 `LOLDataStudio-Formal-3.6-Online-20261225.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
