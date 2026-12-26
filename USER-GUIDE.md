@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.6-20261225"><strong>下载正式版 3.6</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226"><strong>下载正式版 3.7</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -36,6 +36,10 @@
 ## 最近更新
 
 点击主屏右上角的在线人数，即可查看在当前工作区公开在线的成员和所在页面。副屏不显示名单。BP 总览的常规展示按录入顺序从左到右排列，同一天重复的局号仍按录入先后显示。
+
+**正式版 3.7 · 2026-12-26**
+
+新增训练赛时展开录入区，取消时收起。排位总览跟随已发布的公共名单。更新安装和卸载向导，升级后会尝试将旧默认目录改名为 LOL Data Studio。
 
 **正式版 3.6 · 2026-12-25**
 
@@ -745,7 +749,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.6 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.6-20261225)，从 **Assets** 下载 `LOLDataStudio-Formal-3.6-Online-20261225.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.7 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226)，从 **Assets** 下载 `LOLDataStudio-Formal-3.7-Online-20261226-r2.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
@@ -757,4 +761,4 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 用安装包升级时，先备份本机资料并退出软件，再选原正式版的安装目录，以保留本机数据和配置。登录后按权限读取团队资料。 [正式版更新日志](CHANGELOG.md)
 
-登录后打开「设置 → 检查更新」。发现新版本时，可先查看更新说明，再选择「下载并更新」。
+3.7 仅通过完整安装包升级。请从上方发布页下载安装包，软件内不会收到本次升级提示。
