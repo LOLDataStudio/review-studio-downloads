@@ -749,7 +749,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 3.7 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226)，从 **Assets** 下载 `LOLDataStudio-Formal-3.7-Online-20261226-r2.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 3.7 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226)，从 **Assets** 下载 `LOLDataStudio-Formal-3.7-Online-20261226-r3.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 

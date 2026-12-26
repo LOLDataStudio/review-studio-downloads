@@ -14,8 +14,8 @@
   查职业赛事、研究选手排位，结合自己的训练赛准备下一场 BP。
 </p>
 <p align="center">
-  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.7-Online-20261226-r2.exe">下载正式版 3.7 · Windows x64</a></strong> ·
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.7-20261226/LOLDataStudio-Formal-3.7-Online-20261226-r2.exe">GitHub 下载</a>
+  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.7-Online-20261226-r3.exe">下载正式版 3.7 · Windows x64</a></strong> ·
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.7-20261226/LOLDataStudio-Formal-3.7-Online-20261226-r3.exe">GitHub 下载</a>
 </p>
 <p align="center">
   <a href="https://loldatastudio.cn/">官网</a> ·
@@ -48,19 +48,19 @@
 | 项目 | 正式版 3.7 |
 | --- | --- |
 | 发布日期 | 2026 年 12 月 26 日 |
-| 文件名 | `LOLDataStudio-Formal-3.7-Online-20261226-r2.exe` |
-| 大小 | 166,078,463 字节 |
+| 文件名 | `LOLDataStudio-Formal-3.7-Online-20261226-r3.exe` |
+| 大小 | 166,510,591 字节 |
 
 在安装包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.7-Online-20261226-r2.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.7-Online-20261226-r3.exe
 ```
 
 将输出中的 `Hash` 与下方的值对照，字母大小写不影响结果。
 
 ```text
-7f68d9c5dc43116832811331825f8c1fdf8f1fff627ad01882f825b02bb7d77f
+d790aa7d97ea244bdd952bdece22fcf08420bed8b5e37b08550ff1eb3e1273a7
 ```
 
 </details>

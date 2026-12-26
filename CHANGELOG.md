@@ -6,7 +6,7 @@
 
 ## 3.7 — 2026-12-26（Windows 在线正式版）
 
-以下为相对正式版 3.6 的累计变化。安装包为 `LOLDataStudio-Formal-3.7-Online-20261226-r2.exe`。
+以下为相对正式版 3.6 的累计变化。安装包为 `LOLDataStudio-Formal-3.7-Online-20261226-r3.exe`。
 
 ### 功能新增
 
