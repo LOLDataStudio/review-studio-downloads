@@ -15,11 +15,11 @@ LOL Data Studio 是一款 Windows 桌面软件，供英雄联盟队伍记录训�
 
 ## 下载与安装
 
-[**下载正式版 3.6（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.6-20261225) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
+[**下载正式版 3.7（Windows x64）**](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226) · [使用指南](USER-GUIDE.md) · [正式版更新日志](CHANGELOG.md)
 
-在发布页的 **Assets** 下载 `LOLDataStudio-Formal-3.6-Online-20261225.exe` 并安装。
+在发布页的 **Assets** 下载 `LOLDataStudio-Formal-3.7-Online-20261226-r2.exe` 并安装。
 
-第一次打开时要联网。已有 3.5 的用户可在「设置 → 检查更新」升级。新版保留本机资料、个人设置和有效登录。
+首次使用需要联网。升级到 3.7 请下载完整安装包。保存工作并退出软件，确认向导找到原安装位置后再安装，无需先卸载。
 
 已安装支持软件内更新的正式版时，登录后可在「设置 → 检查更新」升级。想先熟悉训练赛、赛程和排位页面，可以使用内置样例数据的[官网演示版](https://reviewstudio.lyadata.site/)。
 
@@ -84,6 +84,10 @@ Picks & Bans 里既可以顺着系列赛看每一局，也能把几局排到同�
 点标题栏铃铛查看公共资料变更、更新和定向通知。复盘时也可右键侧栏入口，选「在新窗口打开」，在另一个窗口并排看数据。
 
 ## 最近更新
+
+**正式版 3.7 · 2026-12-26**
+
+新增训练赛时展开录入区，取消时收起。排位总览跟随已发布的公共名单。更新安装和卸载向导，升级后会尝试将旧默认目录改名为 LOL Data Studio。
 
 **正式版 3.6 · 2026-12-25**
 
