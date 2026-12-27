@@ -14,8 +14,8 @@
   查职业赛事、研究选手排位，结合自己的训练赛准备下一场 BP。
 </p>
 <p align="center">
-  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.7-Online-20261226-r3.exe">下载正式版 3.7 · Windows x64</a></strong> ·
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.7-20261226/LOLDataStudio-Formal-3.7-Online-20261226-r3.exe">GitHub 下载</a>
+  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.8-Online-20261227.exe">下载正式版 3.8 · Windows x64</a></strong> ·
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.8-20261227/LOLDataStudio-Formal-3.8-Online-20261227.exe">GitHub 下载</a>
 </p>
 <p align="center">
   <a href="https://loldatastudio.cn/">官网</a> ·
@@ -28,13 +28,13 @@
 
 ![Worlds 赛事时间线，左侧是瑞士轮积分和每轮对手，右侧是淘汰赛对阵图](assets/readme-37/world.webp)
 
-本页展示正式版 3.7 的「朱红」主题。赛事和版本截图使用安装包内的公开资料，排位、训练赛和 BP 方案使用演示数据。
+下图取自正式版 3.7 的「朱红」主题。赛事和版本截图使用安装包内的公开资料，排位、训练赛和 BP 方案使用演示数据。
 
 ## 下载与安装
 
-**升级到 3.7 需要下载完整安装包，软件内不会推送这个版本。**
+**已安装正式版 3.7 的用户可以在软件内「检查更新」，升级到 3.8。** 首次安装或使用更早版本时，请下载完整安装包。
 
-1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.7-20261226) 的 **Assets** 中下载安装包。
+1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.8-20261227) 的 **Assets** 中下载安装包。
 2. 如果已经装过正式版，先保存工作、备份资料并退出软件。无需卸载，也不要删除原目录。
 3. 运行安装包。升级时确认向导找到原正式版目录，再点「开始安装」。首次使用需要联网。
 
@@ -45,22 +45,22 @@
 
 两个下载地址提供同一个文件。此安装包未使用 Windows 发布者证书签名。
 
-| 项目 | 正式版 3.7 |
+| 项目 | 正式版 3.8 |
 | --- | --- |
-| 发布日期 | 2026 年 12 月 26 日 |
-| 文件名 | `LOLDataStudio-Formal-3.7-Online-20261226-r3.exe` |
-| 大小 | 166,510,591 字节 |
+| 发布日期 | 2026 年 12 月 27 日 |
+| 文件名 | `LOLDataStudio-Formal-3.8-Online-20261227.exe` |
+| 大小 | 166,523,786 字节 |
 
 在安装包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.7-Online-20261226-r3.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.8-Online-20261227.exe
 ```
 
 将输出中的 `Hash` 与下方的值对照，字母大小写不影响结果。
 
 ```text
-d790aa7d97ea244bdd952bdece22fcf08420bed8b5e37b08550ff1eb3e1273a7
+9205883fbe65478d81157fdec33fc5ed41921d998a948f03ff313a115f6f6e38
 ```
 
 </details>
@@ -171,7 +171,14 @@ d790aa7d97ea244bdd952bdece22fcf08420bed8b5e37b08550ff1eb3e1273a7
 
 成员加入团队后，按权限查看或编辑训练赛和备战资料。点击主屏右上角的在线人数可查看公开在线成员。管理员可以审批入队申请、核对操作记录并恢复符合条件的修改。
 
-## 最近更新
+## 正式版 3.8 更新
+
+- **逐局查看备注**　右键点击训练赛中的英雄，选择「备注」。把鼠标移到头像上，黄色备注就会出现在这局的对位下方。备注可以和优劣标记一起保留。
+- **查看队友正在编辑的位置**　编辑框上显示队友头像和 ID。只展开 BP＋KDA 查看记录时，不会出现编辑提示。
+- **从热门英雄查比赛**　在赛区总览打开单路热门英雄明细，点击胜负下方的「对局详情」，副屏会列出符合当前筛选条件的比赛。
+- **核对 BP 顺序**　训练赛 BP 换队时，英雄名保持在原格。保存后在本机重开同一局，仍按录入时的左右顺序显示。
+
+## 此前更新
 
 - **连续录入训练赛**　点「新增训练赛」，原有记录随录入区一起下移。取消后收起录入区，未保存的内容会清除。切到 BP 总览再回来，列表保留滚动位置。
 - **查看对位战绩**　筛选对手的英雄时，胜负和胜率统一按己方统计。例如点对位上路的纳尔，就能看到本队打纳尔赢了几局。
