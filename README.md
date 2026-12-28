@@ -14,8 +14,8 @@
   查职业赛事、研究选手排位，结合自己的训练赛准备下一场 BP。
 </p>
 <p align="center">
-  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.8-Online-20261227.exe">下载正式版 3.8 · Windows x64</a></strong> ·
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.8-20261227/LOLDataStudio-Formal-3.8-Online-20261227.exe">GitHub 下载</a>
+  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.8.1-Online-20261228.exe">下载正式版 3.8.1 · Windows x64</a></strong> ·
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.8.1-20261228/LOLDataStudio-Formal-3.8.1-Online-20261228.exe">GitHub 下载</a>
 </p>
 <p align="center">
   <a href="https://loldatastudio.cn/">官网</a> ·
@@ -32,9 +32,9 @@
 
 ## 下载与安装
 
-**已安装正式版 3.7 的用户可以在软件内「检查更新」，升级到 3.8。** 首次安装或使用更早版本时，请下载完整安装包。
+**已安装正式版 3.8 的用户可以在软件内「检查更新」，升级到 3.8.1。** 首次安装或使用更早版本时，请下载完整安装包。
 
-1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.8-20261227) 的 **Assets** 中下载安装包。
+1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.8.1-20261228) 的 **Assets** 中下载安装包。
 2. 如果已经装过正式版，先保存工作、备份资料并退出软件。无需卸载，也不要删除原目录。
 3. 运行安装包。升级时确认向导找到原正式版目录，再点「开始安装」。首次使用需要联网。
 
@@ -45,22 +45,22 @@
 
 两个下载地址提供同一个文件。此安装包未使用 Windows 发布者证书签名。
 
-| 项目 | 正式版 3.8 |
+| 项目 | 正式版 3.8.1 |
 | --- | --- |
-| 发布日期 | 2026 年 12 月 27 日 |
-| 文件名 | `LOLDataStudio-Formal-3.8-Online-20261227.exe` |
-| 大小 | 166,523,786 字节 |
+| 发布日期 | 2026 年 12 月 28 日 |
+| 文件名 | `LOLDataStudio-Formal-3.8.1-Online-20261228.exe` |
+| 大小 | 166,524,342 字节 |
 
 在安装包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.8-Online-20261227.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.8.1-Online-20261228.exe
 ```
 
 将输出中的 `Hash` 与下方的值对照，字母大小写不影响结果。
 
 ```text
-9205883fbe65478d81157fdec33fc5ed41921d998a948f03ff313a115f6f6e38
+88f092123af3e3da8092c11edc06144a132262a3fe7732741ae17a99cc7fca05
 ```
 
 </details>
@@ -170,6 +170,12 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.8-Online-20
 ## 团队协作
 
 成员加入团队后，按权限查看或编辑训练赛和备战资料。点击主屏右上角的在线人数可查看公开在线成员。管理员可以审批入队申请、核对操作记录并恢复符合条件的修改。
+
+## 正式版 3.8.1 更新
+
+- **标记英雄**　右键点击训练赛中的己方或对位英雄头像，选「？」把整格标黄，再选一次取消。问号不计入对线评分。
+- **单独写备注**　右键后即可输入备注，不用先选颜色。头像旁的黄点已移除，悬停时仍可在该局对位下方查看备注。
+- **问号排版**　右键菜单中的问号居中显示，字重与相邻选项一致。
 
 ## 正式版 3.8 更新
 
