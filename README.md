@@ -14,8 +14,8 @@
   查职业赛事、研究选手排位，结合自己的训练赛准备下一场 BP。
 </p>
 <p align="center">
-  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-3.9-Online-20261229.exe">下载正式版 3.9 · Windows x64</a></strong> ·
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-3.9-20261229/LOLDataStudio-Formal-3.9-Online-20261229.exe">GitHub 下载</a>
+  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-4.0-Online-20261229.exe">下载正式版 4.0 · Windows x64</a></strong> ·
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-4.0-20261229/LOLDataStudio-Formal-4.0-Online-20261229.exe">GitHub 下载</a>
 </p>
 <p align="center">
   <a href="https://loldatastudio.cn/">官网</a> ·
@@ -32,9 +32,9 @@
 
 ## 下载与安装
 
-**已安装正式版 3.8.1 的用户可以在软件内「检查更新」，升级到 3.9。** 首次安装或使用更早版本时，请下载完整安装包。
+**已安装正式版 3.9 的用户可以在软件内「检查更新」，升级到 4.0。** 首次安装或使用更早版本时，请下载完整安装包。
 
-1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-3.9-20261229) 的 **Assets** 中下载安装包。
+1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.0-20261229) 的 **Assets** 中下载安装包。
 2. 如果已经装过正式版，先保存工作、备份资料并退出软件。无需卸载，也不要删除原目录。
 3. 运行安装包。升级时确认向导找到原正式版目录，再点「开始安装」。首次使用需要联网。
 
@@ -45,22 +45,22 @@
 
 两个下载地址提供同一个文件。此安装包未使用 Windows 发布者证书签名。
 
-| 项目 | 正式版 3.9 |
+| 项目 | 正式版 4.0 |
 | --- | --- |
 | 发布日期 | 2026 年 12 月 29 日 |
-| 文件名 | `LOLDataStudio-Formal-3.9-Online-20261229.exe` |
-| 大小 | 166,820,933 字节 |
+| 文件名 | `LOLDataStudio-Formal-4.0-Online-20261229.exe` |
+| 大小 | 166,820,607 字节 |
 
 在安装包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.9-Online-20261229.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-4.0-Online-20261229.exe
 ```
 
 将输出中的 `Hash` 与下方的值对照，字母大小写不影响结果。
 
 ```text
-3947c6e02eacf820f96a30ba2b1f486c77a4d3a33d068df48f075d4b8b998beb
+027ef7d93061ca637a9d9d483eee36549145b17647feb822728de09851977cc2
 ```
 
 </details>
@@ -163,13 +163,20 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-3.9-Online-20
 
 「英雄优先级」按分路整理英雄池，拖动调整顺序，右键标记绝活或已使用的英雄。「BP 总览」可以并排看多局禁选，也可以切换到横向展示，固定高亮关注的英雄。
 
-在「BP 模拟」里，输入模式可以并排比较多局方案。三个拖拽模式共用同一页、同一局的禁选和备选，切换布局后可以接着排。打印时勾选需要带到现场的方案，每局一页。
+在「BP 模拟」里，输入模式可以并排比较多局方案。三个拖拽模式共用同一页、同一局的禁选和备选，切换布局后可以接着排。模式 1 和 2 的英雄池与「英雄优先级」同步。双列 Pick 在模式 3，每个模拟页单独保存一份英雄池，每路两行。打印时勾选需要带到现场的方案，每局一页。
 
 ![首局和换边两套 BP 方案，主选旁边留有备选，中间分别记录两轮选人思路](assets/readme-37/bp.webp)
 
 ## 团队协作
 
 成员加入团队后，按权限查看或编辑训练赛和备战资料。点击主屏右上角的在线人数可查看公开在线成员。管理员可以审批入队申请、核对操作记录并恢复符合条件的修改。
+
+## 正式版 4.0 更新
+
+- **BP 模拟**　双列 Pick 移到拖拽模式 3。把第二个英雄拖到右格，两个头像会分别留在中格和右格。三种模式的分路标识和拖动让位效果统一，模式 3 的右键菜单更清晰。
+- **液态玻璃**　可在设置中自选色调，浅色和深色共用。滚动页面时，内容不再透出顶部导航栏。修复切换玻璃主题时窗口大小变化、画面闪烁，以及连续调色时偶尔保存失败的问题。
+- **赛事和排位**　LPL、LCK 和世界赛的赛事状态移到名称右侧，给赛程图多留一行。对阵图里的队名和比分更大。超过 30 天没打排位的选手，卡片右上角的时间会变红。
+- **训练赛记录**　修复输入英雄名后按 Tab 切到下一格时，偶尔无法继续输入的问题。
 
 ## 正式版 3.9 更新
 
