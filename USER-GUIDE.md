@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1-20261230"><strong>下载正式版 4.1</strong></a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1.1-20261231"><strong>下载正式版 4.1.1</strong></a>
   <br><sub>Windows x64</sub>
 </p>
 
@@ -36,6 +36,10 @@
 ## 最近更新
 
 点击主屏右上角的在线人数，即可查看在当前工作区公开在线的成员和所在页面。副屏不显示名单。BP 总览的常规展示按录入顺序从左到右排列，同一天重复的局号仍按录入先后显示。
+
+**正式版 4.1.1 · 2026-12-31**
+
+五种皮肤统一使用系统小圆角。毛玻璃恢复小圆角，液态玻璃从最小化还原时，阴影随窗口一起展开。
 
 **正式版 4.1 · 2026-12-30**
 
@@ -793,7 +797,7 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 ## 安装与使用
 
-1. 在 Windows x64 上打开[正式版 4.1 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1-20261230)，从 **Assets** 下载 `LOLDataStudio-Formal-4.1-Online-20261230.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
+1. 在 Windows x64 上打开[正式版 4.1.1 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1.1-20261231)，从 **Assets** 下载 `LOLDataStudio-Formal-4.1.1-Online-20261231.exe` 并运行。可用发布页的 `SHA256SUMS.txt` 核对安装包。
 2. 第一次打开需要联网。可先浏览公开赛事。要进入团队工作空间，在「设置 → 个人信息」登录或注册，再申请加入团队。
 3. 入队后打开「训练赛记录」，录入一局并保存。通过 **BP＋KDA** 检查阵容，点「复盘」查看时间轴与赛后总结。
 
@@ -805,4 +809,4 @@ Champion Stats 和 Player Stats 的「伤转」按每局对英雄伤害 ÷ 当�
 
 用安装包升级时，先备份本机资料并退出软件，再选原正式版的安装目录，以保留本机数据和配置。登录后按权限读取团队资料。 [正式版更新日志](CHANGELOG.md)
 
-从正式版 4.0 升级到 4.1，可在软件内「检查更新」。首次安装或使用更早版本时，请从上方发布页下载完整安装包。
+从正式版 4.1 升级到 4.1.1，可在软件内「检查更新」。首次安装或使用更早版本时，请从上方发布页下载完整安装包。

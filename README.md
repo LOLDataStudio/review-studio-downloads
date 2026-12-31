@@ -14,8 +14,7 @@
   查职业赛事、研究选手排位，结合自己的训练赛准备下一场 BP。
 </p>
 <p align="center">
-  <strong><a href="https://loldatastudio.cn/download/LOLDataStudio-Formal-4.1-Online-20261230.exe">下载正式版 4.1 · Windows x64</a></strong> ·
-  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-4.1-20261230/LOLDataStudio-Formal-4.1-Online-20261230.exe">GitHub 下载</a>
+  <a href="https://github.com/LOLDataStudio/review-studio-downloads/releases/download/formal-4.1.1-20261231/LOLDataStudio-Formal-4.1.1-Online-20261231.exe"><strong>下载正式版 4.1.1 · Windows x64</strong></a>
 </p>
 <p align="center">
   <a href="https://loldatastudio.cn/">官网</a> ·
@@ -32,9 +31,9 @@
 
 ## 下载与安装
 
-**已安装正式版 4.0 的用户可以在软件内「检查更新」，升级到 4.1。** 首次安装或使用更早版本时，请下载完整安装包。
+**已安装正式版 4.1 的用户可以在软件内「检查更新」，升级到 4.1.1。** 首次安装或使用更早版本时，请下载完整安装包。
 
-1. 从上方任选一个下载地址，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1-20261230) 的 **Assets** 中下载安装包。
+1. 点击上方的下载链接，或在 [GitHub 发布页](https://github.com/LOLDataStudio/review-studio-downloads/releases/tag/formal-4.1.1-20261231) 的 **Assets** 中下载安装包。
 2. 如果已经装过正式版，先保存工作、备份资料并退出软件。无需卸载，也不要删除原目录。
 3. 运行安装包。升级时确认向导找到原正式版目录，再点「开始安装」。首次使用需要联网。
 
@@ -43,24 +42,24 @@
 <details>
 <summary>核对安装包文件名、大小和 SHA-256</summary>
 
-两个下载地址提供同一个文件。此安装包未使用 Windows 发布者证书签名。
+此安装包未使用 Windows 发布者证书签名。
 
-| 项目 | 正式版 4.1 |
+| 项目 | 正式版 4.1.1 |
 | --- | --- |
-| 发布日期 | 2026 年 12 月 30 日 |
-| 文件名 | `LOLDataStudio-Formal-4.1-Online-20261230.exe` |
-| 大小 | 166,818,654 字节 |
+| 发布日期 | 2026 年 12 月 31 日 |
+| 文件名 | `LOLDataStudio-Formal-4.1.1-Online-20261231.exe` |
+| 大小 | 166,812,957 字节 |
 
 在安装包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-4.1-Online-20261230.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-4.1.1-Online-20261231.exe
 ```
 
 将输出中的 `Hash` 与下方的值对照，字母大小写不影响结果。
 
 ```text
-922a7d82d7fabb8364f346683810754df2e813948ae57103e1b17001d20dcce2
+d069ff4b8b8da9b6acbf9f485e8c9e78bc260c4bf0d68889873d7ecf81fda8c4
 ```
 
 </details>
@@ -170,6 +169,11 @@ Get-FileHash -Algorithm SHA256 -LiteralPath .\LOLDataStudio-Formal-4.1-Online-20
 ## 团队协作
 
 成员加入团队后，按权限查看或编辑训练赛和备战资料。点击主屏右上角的在线人数可查看公开在线成员。管理员可以审批入队申请、核对操作记录并恢复符合条件的修改。
+
+## 正式版 4.1.1 更新
+
+- **窗口圆角**　五种皮肤统一使用朱红的系统小圆角，减轻玻璃窗口边缘的锯齿感。
+- **液态玻璃**　从最小化还原时，阴影随窗口一起展开。
 
 ## 正式版 4.1 更新
 
